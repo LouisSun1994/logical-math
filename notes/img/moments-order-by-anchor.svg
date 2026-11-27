@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="726" viewBox="0 0 980 726" font-family="-apple-system, 'PingFang TC', 'Noto Sans TC', Helvetica, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<rect width="980" height="726" fill="#fff"/>
+<text x="20.0" y="28.0" fill="#222" font-size="15" font-weight="600" text-anchor="start">動差的兩個旋鈕：階（delta 做幾次方）× 錨點（delta 從哪裡量起）</text>
+<text x="20.0" y="48.0" fill="#555" font-size="12" font-weight="400" text-anchor="start">機器乙：派彩 0、1、4、10 倍，機率 0.55、0.30、0.14、0.01（圓點大小 = 機率）。配方：選錨點 → 算 delta → 做 k 次方 → 按機率平均。</text>
+<rect x="20.0" y="62.0" width="462.0" height="196.0" fill="#fbfbfb" fill-opacity="1" stroke="#e2e2e2" stroke-width="1" rx="6"/>
+<text x="34.0" y="86.0" fill="#222" font-size="15" font-weight="600" text-anchor="start">一階 × 錨點在 0</text>
+<text x="34.0" y="106.0" fill="#555" font-size="12" font-weight="400" text-anchor="start">delta = 派彩本身；箭頭全朝右，不會抵消</text>
+<line x1="76.0" y1="148.0" x2="384.0" y2="148.0" stroke="#999" stroke-width="1"/>
+<circle cx="90.0" cy="148.0" r="9.6" fill="#9aa0a6"/>
+<circle cx="118.0" cy="148.0" r="7.1" fill="#9aa0a6"/>
+<circle cx="202.0" cy="148.0" r="4.9" fill="#9aa0a6"/>
+<circle cx="370.0" cy="148.0" r="2.5" fill="#9aa0a6"/>
+<text x="90.0" y="134.0" fill="#888" font-size="11" font-weight="400" text-anchor="middle">0</text>
+<text x="118.0" y="134.0" fill="#888" font-size="11" font-weight="400" text-anchor="middle">1</text>
+<text x="202.0" y="134.0" fill="#888" font-size="11" font-weight="400" text-anchor="middle">4</text>
+<text x="370.0" y="134.0" fill="#888" font-size="11" font-weight="400" text-anchor="middle">10</text>
+<line x1="90.0" y1="176.0" x2="112.0" y2="176.0" stroke="#2a9d8f" stroke-width="2"/>
+<polygon points="118.0,176.0 110.0,172.0 110.0,180.0" fill="#2a9d8f" fill-opacity="1" stroke="none" stroke-width="1"/>
+<text x="126.0" y="180.0" fill="#2a9d8f" font-size="11" font-weight="600" text-anchor="start">+1</text>
+<line x1="90.0" y1="192.0" x2="196.0" y2="192.0" stroke="#2a9d8f" stroke-width="2"/>
+<polygon points="202.0,192.0 194.0,188.0 194.0,196.0" fill="#2a9d8f" fill-opacity="1" stroke="none" stroke-width="1"/>
+<text x="210.0" y="196.0" fill="#2a9d8f" font-size="11" font-weight="600" text-anchor="start">+4</text>
+<line x1="90.0" y1="208.0" x2="364.0" y2="208.0" stroke="#2a9d8f" stroke-width="2"/>
+<polygon points="370.0,208.0 362.0,204.0 362.0,212.0" fill="#2a9d8f" fill-opacity="1" stroke="none" stroke-width="1"/>
+<text x="378.0" y="212.0" fill="#2a9d8f" font-size="11" font-weight="600" text-anchor="start">+10</text>
+<text x="34.0" y="234.0" fill="#222" font-size="12" font-weight="400" text-anchor="start">按機率加總：0.30 + 0.56 + 0.10 = 0.96</text>
+<text x="34.0" y="251.0" fill="#2a9d8f" font-size="12" font-weight="600" text-anchor="start">→ 期望值（一階動差）= 理論 RTP</text>
+<rect x="498.0" y="62.0" width="462.0" height="196.0" fill="#fbfbfb" fill-opacity="1" stroke="#e2e2e2" stroke-width="1" rx="6"/>
+<text x="512.0" y="86.0" fill="#222" font-size="15" font-weight="600" text-anchor="start">一階 × 錨點在期望值 0.96</text>
+<text x="512.0" y="106.0" fill="#555" font-size="12" font-weight="400" text-anchor="start">delta = 誤差；箭頭有左有右（1 倍的 +0.04 太短，畫不出來）</text>
+<line x1="554.0" y1="148.0" x2="862.0" y2="148.0" stroke="#999" stroke-width="1"/>
+<circle cx="568.0" cy="148.0" r="9.6" fill="#9aa0a6"/>
+<circle cx="596.0" cy="148.0" r="7.1" fill="#9aa0a6"/>
+<circle cx="680.0" cy="148.0" r="4.9" fill="#9aa0a6"/>
+<circle cx="848.0" cy="148.0" r="2.5" fill="#9aa0a6"/>
+<text x="568.0" y="134.0" fill="#888" font-size="11" font-weight="400" text-anchor="middle">0</text>
+<text x="680.0" y="134.0" fill="#888" font-size="11" font-weight="400" text-anchor="middle">4</text>
+<text x="848.0" y="134.0" fill="#888" font-size="11" font-weight="400" text-anchor="middle">10</text>
+<polygon points="594.9,151.0 588.9,162.0 600.9,162.0" fill="#6f63d2" fill-opacity="1" stroke="none" stroke-width="1"/>
+<text x="604.9" y="164.0" fill="#6f63d2" font-size="11" font-weight="600" text-anchor="start">錨點 0.96</text>
+<line x1="594.9" y1="162.0" x2="594.9" y2="214.0" stroke="#6f63d2" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="594.9" y1="176.0" x2="574.0" y2="176.0" stroke="#e76f51" stroke-width="2"/>
+<polygon points="568.0,176.0 576.0,172.0 576.0,180.0" fill="#e76f51" fill-opacity="1" stroke="none" stroke-width="1"/>
+<text x="560.0" y="180.0" fill="#e76f51" font-size="11" font-weight="600" text-anchor="end">−0.96</text>
+<line x1="594.9" y1="192.0" x2="674.0" y2="192.0" stroke="#6f63d2" stroke-width="2"/>
+<polygon points="680.0,192.0 672.0,188.0 672.0,196.0" fill="#6f63d2" fill-opacity="1" stroke="none" stroke-width="1"/>
+<text x="688.0" y="196.0" fill="#6f63d2" font-size="11" font-weight="600" text-anchor="start">+3.04</text>
+<line x1="594.9" y1="208.0" x2="842.0" y2="208.0" stroke="#6f63d2" stroke-width="2"/>
+<polygon points="848.0,208.0 840.0,204.0 840.0,212.0" fill="#6f63d2" fill-opacity="1" stroke="none" stroke-width="1"/>
+<text x="856.0" y="212.0" fill="#6f63d2" font-size="11" font-weight="600" text-anchor="start">+9.04</text>
+<text x="512.0" y="234.0" fill="#222" font-size="12" font-weight="400" text-anchor="start">按機率加總：−0.528 + 0.012 + 0.426 + 0.090 = 0</text>
+<text x="512.0" y="251.0" fill="#6f63d2" font-size="12" font-weight="600" text-anchor="start">→ 永遠是 0：期望值就是平衡點，左右抵消，看不到晃動</text>
+<rect x="20.0" y="270.0" width="462.0" height="440.0" fill="#fbfbfb" fill-opacity="1" stroke="#e2e2e2" stroke-width="1" rx="6"/>
+<text x="34.0" y="294.0" fill="#222" font-size="15" font-weight="600" text-anchor="start">二階 × 錨點在 0</text>
+<text x="34.0" y="314.0" fill="#555" font-size="12" font-weight="400" text-anchor="start">delta 當邊長，面積 = delta²；面積沒有方向</text>
+<text x="90.0" y="346.0" fill="#888" font-size="11" font-weight="400" text-anchor="middle">0</text>
+<text x="118.0" y="346.0" fill="#888" font-size="11" font-weight="400" text-anchor="middle">1</text>
+<text x="202.0" y="346.0" fill="#888" font-size="11" font-weight="400" text-anchor="middle">4</text>
+<text x="370.0" y="346.0" fill="#888" font-size="11" font-weight="400" text-anchor="middle">10</text>
+<rect x="90.0" y="354.0" width="280.0" height="280.0" fill="#2a9d8f" fill-opacity="0.1" stroke="#2a9d8f" stroke-width="1" rx="0"/>
+<rect x="90.0" y="354.0" width="112.0" height="112.0" fill="#2a9d8f" fill-opacity="0.2" stroke="#2a9d8f" stroke-width="1" rx="0"/>
+<rect x="90.0" y="354.0" width="28.0" height="28.0" fill="#2a9d8f" fill-opacity="0.5" stroke="#2a9d8f" stroke-width="1" rx="0"/>
+<text x="104.0" y="372.0" fill="#fff" font-size="11" font-weight="600" text-anchor="middle">1</text>
+<text x="160.0" y="434.0" fill="#2a9d8f" font-size="13" font-weight="600" text-anchor="middle">16</text>
+<text x="286.0" y="570.0" fill="#2a9d8f" font-size="13" font-weight="600" text-anchor="middle">100</text>
+<text x="34.0" y="662.0" fill="#222" font-size="12" font-weight="400" text-anchor="start">面積按機率加總：1×0.30 + 16×0.14 + 100×0.01 = 3.54</text>
+<text x="34.0" y="679.0" fill="#2a9d8f" font-size="12" font-weight="600" text-anchor="start">→ 二階動差；開根號 1.88 = 派彩的 RMS</text>
+<text x="34.0" y="698.0" fill="#555" font-size="11" font-weight="400" text-anchor="start">最遠的那一點面積最大：階數越高，越由尾巴說了算</text>
+<rect x="498.0" y="270.0" width="462.0" height="440.0" fill="#fbfbfb" fill-opacity="1" stroke="#e2e2e2" stroke-width="1" rx="6"/>
+<text x="512.0" y="294.0" fill="#222" font-size="15" font-weight="600" text-anchor="start">二階 × 錨點在期望值 0.96</text>
+<text x="512.0" y="314.0" fill="#555" font-size="12" font-weight="400" text-anchor="start">同樣畫面積，但從期望值量起</text>
+<text x="568.0" y="346.0" fill="#888" font-size="11" font-weight="400" text-anchor="middle">0</text>
+<text x="680.0" y="346.0" fill="#888" font-size="11" font-weight="400" text-anchor="middle">4</text>
+<text x="848.0" y="346.0" fill="#888" font-size="11" font-weight="400" text-anchor="middle">10</text>
+<text x="600.9" y="332.0" fill="#6f63d2" font-size="11" font-weight="600" text-anchor="start">↓ 錨點 0.96</text>
+<rect x="594.9" y="354.0" width="253.1" height="253.1" fill="#6f63d2" fill-opacity="0.1" stroke="#6f63d2" stroke-width="1" rx="0"/>
+<rect x="594.9" y="354.0" width="85.1" height="85.1" fill="#6f63d2" fill-opacity="0.2" stroke="#6f63d2" stroke-width="1" rx="0"/>
+<rect x="568.0" y="354.0" width="26.9" height="26.9" fill="#e76f51" fill-opacity="0.45" stroke="#e76f51" stroke-width="1" rx="0"/>
+<text x="562.0" y="371.0" fill="#e76f51" font-size="11" font-weight="600" text-anchor="end">0.92</text>
+<text x="640.9" y="414.0" fill="#6f63d2" font-size="13" font-weight="600" text-anchor="middle">9.24</text>
+<text x="774.9" y="554.0" fill="#6f63d2" font-size="13" font-weight="600" text-anchor="middle">81.72</text>
+<text x="512.0" y="662.0" fill="#222" font-size="12" font-weight="400" text-anchor="start">面積按機率加總：0.507 + 0.0005 + 1.294 + 0.817 = 2.62</text>
+<text x="512.0" y="679.0" fill="#6f63d2" font-size="12" font-weight="600" text-anchor="start">→ 變異數（二階中心動差）；開根號 1.62 = 標準差 σ</text>
+<text x="512.0" y="698.0" fill="#e76f51" font-size="11" font-weight="400" text-anchor="start">橘色：期望值左邊的 delta（−0.96），平方後一樣是正的面積，抵消不了</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo5NDY2MWRkNS1jNTVkLTRlNzctYWQxOS0wODRkMGIxOTdhZTUAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaJn5RMqewCU5ofD26Ma7mBcAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpkYWYzOGM3OS1kN2NmLTQzNGUtYWU0Ni04ZjU4MjAxZWZjMjhscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoifN5Hwzody2+wUVS/zfa0AAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggjjAhdXPWzc/qEiFFCGCYHAYpPwPg0MZjbEWCTHfqiwOkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaHd+iD69iyUP69zt6vB5NY4AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYILEFdRUl/B9ZESdqFAp9hjQAuMMbLVp0lJaXbMZbJTQtZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSYSZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjk0NjYxZGQ1LWM1NWQtNGU3Ny1hZDE5LTA4NGQwYjE5N2FlNS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmJlMGQzNTAxLWI1MjctNGE5OS04ODFjLTY3MWY0MGYwYmIxN3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCOMCF1c9bNz+oSIUUIYJgcBik/A+DQxmNsRYJMd+qLA6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggJyA3prznwQuW7+nye6HLAOE1gyFMxKY/M4FNDWJT6POiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggWGU2e7f99Yo5blmm+VQpZi1Uu/XSP7StmGZhKJgZj1p0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQGluIHJLOn0QGtTYEmNU/sDyFOr5FKZ0hrISkpsR2bzi3j8+9RNdLQHstt9JS1LqZ+oSG+0D73/2Kv25EjOvb14=</c2pa:manifest></metadata></svg>
