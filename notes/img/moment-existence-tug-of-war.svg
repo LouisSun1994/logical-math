@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="500" viewBox="0 0 980 500" font-family="-apple-system, 'PingFang TC', 'Noto Sans TC', Helvetica, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<rect width="980" height="500" fill="#fff"/>
+<text x="20.0" y="28.0" fill="#222" font-size="15" font-weight="600" text-anchor="start">動差存不存在：值的次方長多快，對上機率縮多快</text>
+<text x="20.0" y="48.0" fill="#555" font-size="12" font-weight="400" text-anchor="start">三台機器的派彩階梯相同（2、4、8、16……每級 ×2，沒有上限），機率加總都是 1，只差機率每級縮幾倍。長條 = 第 1 到第 8 級各自對加總的貢獻。</text>
+<text x="20.0" y="66.0" fill="#555" font-size="12" font-weight="400" text-anchor="start">每一格用自己的刻度，只看趨勢：越來越矮 → 加得完；一樣高或越來越高 → 加不完。</text>
+<text x="20.0" y="174.0" fill="#222" font-size="14" font-weight="600" text-anchor="start">一階動差</text>
+<text x="20.0" y="194.0" fill="#555" font-size="12" font-weight="400" text-anchor="start">每一列加 p·x</text>
+<rect x="150.0" y="104.0" width="260.0" height="164.0" fill="#fbfbfb" fill-opacity="1" stroke="#e2e2e2" stroke-width="1" rx="6"/>
+<text x="280.0" y="96.0" fill="#222" font-size="13" font-weight="600" text-anchor="middle">聖彼得堡：機率每級 ÷2</text>
+<text x="164.0" y="126.0" fill="#555" font-size="12" font-weight="400" text-anchor="start">每級變成 1 倍</text>
+<line x1="166.0" y1="226.0" x2="394.0" y2="226.0" stroke="#999" stroke-width="1"/>
+<rect x="172.0" y="156.0" width="20.0" height="70.0" fill="#e76f51" fill-opacity="0.8" stroke="none" stroke-width="1" rx="0"/>
+<rect x="200.0" y="156.0" width="20.0" height="70.0" fill="#e76f51" fill-opacity="0.8" stroke="none" stroke-width="1" rx="0"/>
+<rect x="228.0" y="156.0" width="20.0" height="70.0" fill="#e76f51" fill-opacity="0.8" stroke="none" stroke-width="1" rx="0"/>
+<rect x="256.0" y="156.0" width="20.0" height="70.0" fill="#e76f51" fill-opacity="0.8" stroke="none" stroke-width="1" rx="0"/>
+<rect x="284.0" y="156.0" width="20.0" height="70.0" fill="#e76f51" fill-opacity="0.8" stroke="none" stroke-width="1" rx="0"/>
+<rect x="312.0" y="156.0" width="20.0" height="70.0" fill="#e76f51" fill-opacity="0.8" stroke="none" stroke-width="1" rx="0"/>
+<rect x="340.0" y="156.0" width="20.0" height="70.0" fill="#e76f51" fill-opacity="0.8" stroke="none" stroke-width="1" rx="0"/>
+<rect x="368.0" y="156.0" width="20.0" height="70.0" fill="#e76f51" fill-opacity="0.8" stroke="none" stroke-width="1" rx="0"/>
+<text x="182.0" y="152.0" fill="#222" font-size="10" font-weight="400" text-anchor="middle">1.00</text>
+<text x="378.0" y="152.0" fill="#222" font-size="10" font-weight="400" text-anchor="middle">1.00</text>
+<text x="164.0" y="252.0" fill="#e76f51" font-size="12" font-weight="600" text-anchor="start">一樣高 → 加不完：期望值不存在</text>
+<rect x="422.0" y="104.0" width="260.0" height="164.0" fill="#fbfbfb" fill-opacity="1" stroke="#e2e2e2" stroke-width="1" rx="6"/>
+<text x="552.0" y="96.0" fill="#222" font-size="13" font-weight="600" text-anchor="middle">機器丙：機率每級 ÷3</text>
+<text x="436.0" y="126.0" fill="#555" font-size="12" font-weight="400" text-anchor="start">每級變成 2/3 倍</text>
+<line x1="438.0" y1="226.0" x2="666.0" y2="226.0" stroke="#999" stroke-width="1"/>
+<rect x="444.0" y="156.0" width="20.0" height="70.0" fill="#2a9d8f" fill-opacity="0.8" stroke="none" stroke-width="1" rx="0"/>
+<rect x="472.0" y="179.3" width="20.0" height="46.7" fill="#2a9d8f" fill-opacity="0.8" stroke="none" stroke-width="1" rx="0"/>
+<rect x="500.0" y="194.9" width="20.0" height="31.1" fill="#2a9d8f" fill-opacity="0.8" stroke="none" stroke-width="1" rx="0"/>
+<rect x="528.0" y="205.3" width="20.0" height="20.7" fill="#2a9d8f" fill-opacity="0.8" stroke="none" stroke-width="1" rx="0"/>
+<rect x="556.0" y="212.2" width="20.0" height="13.8" fill="#2a9d8f" fill-opacity="0.8" stroke="none" stroke-width="1" rx="0"/>
+<rect x="584.0" y="216.8" width="20.0" height="9.2" fill="#2a9d8f" fill-opacity="0.8" stroke="none" stroke-width="1" rx="0"/>
+<rect x="612.0" y="219.9" width="20.0" height="6.1" fill="#2a9d8f" fill-opacity="0.8" stroke="none" stroke-width="1" rx="0"/>
+<rect x="640.0" y="221.9" width="20.0" height="4.1" fill="#2a9d8f" fill-opacity="0.8" stroke="none" stroke-width="1" rx="0"/>
+<text x="454.0" y="152.0" fill="#222" font-size="10" font-weight="400" text-anchor="middle">1.33</text>
+<text x="650.0" y="217.9" fill="#222" font-size="10" font-weight="400" text-anchor="middle">0.078</text>
+<text x="436.0" y="252.0" fill="#2a9d8f" font-size="12" font-weight="600" text-anchor="start">越來越矮 → 加得完：期望值 = 4</text>
+<rect x="694.0" y="104.0" width="260.0" height="164.0" fill="#fbfbfb" fill-opacity="1" stroke="#e2e2e2" stroke-width="1" rx="6"/>
+<text x="824.0" y="96.0" fill="#222" font-size="13" font-weight="600" text-anchor="middle">機器丁：機率每級 ÷5</text>
+<text x="708.0" y="126.0" fill="#555" font-size="12" font-weight="400" text-anchor="start">每級變成 2/5 倍</text>
+<line x1="710.0" y1="226.0" x2="938.0" y2="226.0" stroke="#999" stroke-width="1"/>
+<rect x="716.0" y="156.0" width="20.0" height="70.0" fill="#2a9d8f" fill-opacity="0.8" stroke="none" stroke-width="1" rx="0"/>
+<rect x="744.0" y="198.0" width="20.0" height="28.0" fill="#2a9d8f" fill-opacity="0.8" stroke="none" stroke-width="1" rx="0"/>
+<rect x="772.0" y="214.8" width="20.0" height="11.2" fill="#2a9d8f" fill-opacity="0.8" stroke="none" stroke-width="1" rx="0"/>
+<rect x="800.0" y="221.5" width="20.0" height="4.5" fill="#2a9d8f" fill-opacity="0.8" stroke="none" stroke-width="1" rx="0"/>
+<rect x="828.0" y="224.2" width="20.0" height="1.8" fill="#2a9d8f" fill-opacity="0.8" stroke="none" stroke-width="1" rx="0"/>
+<rect x="856.0" y="224.5" width="20.0" height="1.5" fill="#2a9d8f" fill-opacity="0.8" stroke="none" stroke-width="1" rx="0"/>
+<rect x="884.0" y="224.5" width="20.0" height="1.5" fill="#2a9d8f" fill-opacity="0.8" stroke="none" stroke-width="1" rx="0"/>
+<rect x="912.0" y="224.5" width="20.0" height="1.5" fill="#2a9d8f" fill-opacity="0.8" stroke="none" stroke-width="1" rx="0"/>
+<text x="726.0" y="152.0" fill="#222" font-size="10" font-weight="400" text-anchor="middle">1.60</text>
+<text x="922.0" y="220.5" fill="#222" font-size="10" font-weight="400" text-anchor="middle">0.003</text>
+<text x="708.0" y="252.0" fill="#2a9d8f" font-size="12" font-weight="600" text-anchor="start">越來越矮 → 加得完：期望值約 2.67</text>
+<text x="20.0" y="350.0" fill="#222" font-size="14" font-weight="600" text-anchor="start">二階動差</text>
+<text x="20.0" y="370.0" fill="#555" font-size="12" font-weight="400" text-anchor="start">每一列加 p·x²</text>
+<rect x="150.0" y="280.0" width="260.0" height="164.0" fill="#fbfbfb" fill-opacity="1" stroke="#e2e2e2" stroke-width="1" rx="6"/>
+<text x="164.0" y="302.0" fill="#555" font-size="12" font-weight="400" text-anchor="start">每級變成 2 倍</text>
+<line x1="166.0" y1="402.0" x2="394.0" y2="402.0" stroke="#999" stroke-width="1"/>
+<rect x="172.0" y="400.5" width="20.0" height="1.5" fill="#e76f51" fill-opacity="0.8" stroke="none" stroke-width="1" rx="0"/>
+<rect x="200.0" y="400.5" width="20.0" height="1.5" fill="#e76f51" fill-opacity="0.8" stroke="none" stroke-width="1" rx="0"/>
+<rect x="228.0" y="399.8" width="20.0" height="2.2" fill="#e76f51" fill-opacity="0.8" stroke="none" stroke-width="1" rx="0"/>
+<rect x="256.0" y="397.6" width="20.0" height="4.4" fill="#e76f51" fill-opacity="0.8" stroke="none" stroke-width="1" rx="0"/>
+<rect x="284.0" y="393.2" width="20.0" height="8.8" fill="#e76f51" fill-opacity="0.8" stroke="none" stroke-width="1" rx="0"/>
+<rect x="312.0" y="384.5" width="20.0" height="17.5" fill="#e76f51" fill-opacity="0.8" stroke="none" stroke-width="1" rx="0"/>
+<rect x="340.0" y="367.0" width="20.0" height="35.0" fill="#e76f51" fill-opacity="0.8" stroke="none" stroke-width="1" rx="0"/>
+<rect x="368.0" y="332.0" width="20.0" height="70.0" fill="#e76f51" fill-opacity="0.8" stroke="none" stroke-width="1" rx="0"/>
+<text x="182.0" y="396.5" fill="#222" font-size="10" font-weight="400" text-anchor="middle">2.00</text>
+<text x="378.0" y="328.0" fill="#222" font-size="10" font-weight="400" text-anchor="middle">256</text>
+<text x="164.0" y="428.0" fill="#e76f51" font-size="12" font-weight="600" text-anchor="start">越來越高 → 加不完：二階不存在</text>
+<rect x="422.0" y="280.0" width="260.0" height="164.0" fill="#fbfbfb" fill-opacity="1" stroke="#e2e2e2" stroke-width="1" rx="6"/>
+<text x="436.0" y="302.0" fill="#555" font-size="12" font-weight="400" text-anchor="start">每級變成 4/3 倍</text>
+<line x1="438.0" y1="402.0" x2="666.0" y2="402.0" stroke="#999" stroke-width="1"/>
+<rect x="444.0" y="392.7" width="20.0" height="9.3" fill="#e76f51" fill-opacity="0.8" stroke="none" stroke-width="1" rx="0"/>
+<rect x="472.0" y="389.5" width="20.0" height="12.5" fill="#e76f51" fill-opacity="0.8" stroke="none" stroke-width="1" rx="0"/>
+<rect x="500.0" y="385.4" width="20.0" height="16.6" fill="#e76f51" fill-opacity="0.8" stroke="none" stroke-width="1" rx="0"/>
+<rect x="528.0" y="379.9" width="20.0" height="22.1" fill="#e76f51" fill-opacity="0.8" stroke="none" stroke-width="1" rx="0"/>
+<rect x="556.0" y="372.5" width="20.0" height="29.5" fill="#e76f51" fill-opacity="0.8" stroke="none" stroke-width="1" rx="0"/>
+<rect x="584.0" y="362.6" width="20.0" height="39.4" fill="#e76f51" fill-opacity="0.8" stroke="none" stroke-width="1" rx="0"/>
+<rect x="612.0" y="349.5" width="20.0" height="52.5" fill="#e76f51" fill-opacity="0.8" stroke="none" stroke-width="1" rx="0"/>
+<rect x="640.0" y="332.0" width="20.0" height="70.0" fill="#e76f51" fill-opacity="0.8" stroke="none" stroke-width="1" rx="0"/>
+<text x="454.0" y="388.7" fill="#222" font-size="10" font-weight="400" text-anchor="middle">2.67</text>
+<text x="650.0" y="328.0" fill="#222" font-size="10" font-weight="400" text-anchor="middle">20.0</text>
+<text x="436.0" y="428.0" fill="#e76f51" font-size="12" font-weight="600" text-anchor="start">越來越高 → 加不完：變異數不存在</text>
+<rect x="694.0" y="280.0" width="260.0" height="164.0" fill="#fbfbfb" fill-opacity="1" stroke="#e2e2e2" stroke-width="1" rx="6"/>
+<text x="708.0" y="302.0" fill="#555" font-size="12" font-weight="400" text-anchor="start">每級變成 4/5 倍</text>
+<line x1="710.0" y1="402.0" x2="938.0" y2="402.0" stroke="#999" stroke-width="1"/>
+<rect x="716.0" y="332.0" width="20.0" height="70.0" fill="#2a9d8f" fill-opacity="0.8" stroke="none" stroke-width="1" rx="0"/>
+<rect x="744.0" y="346.0" width="20.0" height="56.0" fill="#2a9d8f" fill-opacity="0.8" stroke="none" stroke-width="1" rx="0"/>
+<rect x="772.0" y="357.2" width="20.0" height="44.8" fill="#2a9d8f" fill-opacity="0.8" stroke="none" stroke-width="1" rx="0"/>
+<rect x="800.0" y="366.2" width="20.0" height="35.8" fill="#2a9d8f" fill-opacity="0.8" stroke="none" stroke-width="1" rx="0"/>
+<rect x="828.0" y="373.3" width="20.0" height="28.7" fill="#2a9d8f" fill-opacity="0.8" stroke="none" stroke-width="1" rx="0"/>
+<rect x="856.0" y="379.1" width="20.0" height="22.9" fill="#2a9d8f" fill-opacity="0.8" stroke="none" stroke-width="1" rx="0"/>
+<rect x="884.0" y="383.6" width="20.0" height="18.4" fill="#2a9d8f" fill-opacity="0.8" stroke="none" stroke-width="1" rx="0"/>
+<rect x="912.0" y="387.3" width="20.0" height="14.7" fill="#2a9d8f" fill-opacity="0.8" stroke="none" stroke-width="1" rx="0"/>
+<text x="726.0" y="328.0" fill="#222" font-size="10" font-weight="400" text-anchor="middle">3.20</text>
+<text x="922.0" y="383.3" fill="#222" font-size="10" font-weight="400" text-anchor="middle">0.67</text>
+<text x="708.0" y="428.0" fill="#2a9d8f" font-size="12" font-weight="600" text-anchor="start">越來越矮 → 加得完：二階動差 = 16</text>
+<text x="20.0" y="474.0" fill="#222" font-size="12" font-weight="400" text-anchor="start">只會從高階開始斷：聖彼得堡一階就斷；丙一階有、二階斷；丁一、二階有、三階斷（p·x³ 每級變成 8/5 倍）。值有上限的分佈，每一階都存在。</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo1Y2VkZWRjNS1lMDZjLTQ3MjEtYjdiYi04YWE3ZGRlYmU1NmMAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaLkq9ytaXpKv/zrELtNuAEAAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDowYzY1NDdhNS1kMzBiLTQ4ODQtOWRlOS02N2YyYjZjYmMzZTRscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoF7Gp+Aem+dSW5MiZoSgRdwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggGwCTNcQ9rBwzxqMuKiU5TB0qv95uGy90J2uanr0nkJGkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaLlF8tUhNcKs3QyNZDlE0xUAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYILRenSDaBEVp+uVvG7Q/bW6awcY2CvHi7Qc/pvz5DEy1ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GS/1Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjVjZWRlZGM1LWUwNmMtNDcyMS1iN2JiLThhYTdkZGViZTU2Yy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmI4NjU0N2IyLTBmODktNGNlYi04ZWUyLTQwMmVjYmJlNmI0ZHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAbAJM1xD2sHDPGoy4qJTlMHSq/3m4bL3Qna5qevSeQkaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggoQfNM8sqCYi2bS4+V4sFTO6KiuIOJqNspfzNl3NRMEiiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggKKsvmQi7vp2yKwkbReBCg9zR6XGJvYAvJHMGuRclfv10Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQMyijRxSwKE9YjDHNM0OSq1uvv1hUReiKsZ1bJDJMOSNN7W/qL3bn32At0CYwfLxUJv/E9ThDpG9zLLj3Sf0YP8=</c2pa:manifest></metadata></svg>
